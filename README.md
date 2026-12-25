@@ -1,3 +1,24 @@
+<div align="center">
+
+# Anas "baba_yaga" 👋
+
+**Builder · AI Engineer · SUPMTI Student**
+
+23 years old · 2nd-year engineering student at SUPMTI (Cycle d'Ingénieur — Génie Informatique, spécialité Ingénierie des Systèmes Réseaux et Cloud) · Freelancer at **Cloud Rif** (IaaS/PaaS/SaaS, VPS Windows/Linux, game server hosting)
+
+<br />
+
+[![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux)](https://www.linux.org/)
+[![Bash](https://img.shields.io/badge/Bash-4EAA25?logo=gnubash)](https://www.gnu.org/software/bash/)
+[![Ansible](https://img.shields.io/badge/Ansible-EE0000?logo=ansible)](https://www.ansible.com/)
+[![Proxmox](https://img.shields.io/badge/Proxmox-E56246)](https://www.proxmox.com/)
+[![Cloud](https://img.shields.io/badge/Cloud-4285F4?logo=googlecloud)](https://cloud.google.com/)
+[![AI Agents](https://img.shields.io/badge/AI%20Agents-7C3AED)](https://github.com/BabaYaga0010)
+
+</div>
+
+---
+
 # Hi, I'm Anas "baba_yaga" 👋 — Builder · AI Engineer · SUPMTI Student
 
 **23 years old · 2nd-year engineering student at SUPMTI** (Cycle d'Ingénieur — Génie Informatique, spécialité Ingénierie des Systèmes Réseaux et Cloud) · Freelancer at **Cloud Rif** (IaaS/PaaS/SaaS, VPS Windows/Linux, game server hosting)
@@ -15,7 +36,9 @@ I don't wrap APIs for the sake of it. When I need a tool, an assistant, or a sys
 ## What I build
 
 ### A.N.A.S. — my personal AI assistant (flagship)
+
 Self-hosted on my **Proxmox stack** via the **OpenClaw** gateway (WhatsApp / desktop), with:
+
 - **OpenViking** — long-term cross-session memory (my external memory, fully local)
 - **Ollama** — 100% offline local inference
 - **NVIDIA NIM** — cloud inference (Nemotron 3 Super VL, Nemotron 3.5 Bolt, Parakeet ASR for French STT)
@@ -25,6 +48,7 @@ Self-hosted on my **Proxmox stack** via the **OpenClaw** gateway (WhatsApp / des
 A.N.A.S. is my JARVIS-mode assistant. It remembers across sessions, searches when it doesn't know, and helps me build everything else.
 
 ### Virtual Teacher — AI study assistant (flagship)
+
 RAG over BigBlueButton recordings. Attends online classes, answers strictly from what was actually taught — chat + Whisper/Parakeet ASR + screen frames → NVIDIA NIM VLM, FastAPI + React, every answer cited to séance timestamps.
 
 > These two are the point of everything I do. Everything else is practice.
